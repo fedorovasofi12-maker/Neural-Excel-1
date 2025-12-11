@@ -1,0 +1,6 @@
+TNEURALNETWORK16 BITMAP "Images\TNeuralNetwork16x16.bmp"
+TNEURALNETWORK BITMAP "Images\TNeuralNetwork24x24.bmp"
+TNEURALNETWORK32 BITMAP "Images\TNeuralNetwork32x32.bmp"
+TDATABRIDGE16 BITMAP "Images\TDataBridge16x16.bmp"
+TDATABRIDGE BITMAP "Images\TDataBridge24x24.bmp"
+TDATABRIDGE32 BITMAP "Images\TDataBridge32x32.bmp"
